@@ -1,4 +1,4 @@
-# Awesome-Formal-Mathematics-Survey
+# Awesome-Formal-Mathematics
 The official repo for “Toward Research-Level Formal Mathematics with Large Language Models”
 
 
