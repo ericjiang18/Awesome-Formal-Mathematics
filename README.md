@@ -232,6 +232,7 @@ We organize recent approaches along three complementary axes:
 | **[HOL Light](https://www.cl.cam.ac.uk/~jrh13/hol-light/)** | HOL | Kepler Conjecture formalization | HOList | — |
 | **[Metamath](http://us.metamath.org/)** | ZFC Set Theory | Minimalist, 40K+ theorems | GPT-f origin | — |
 | **[AlphaGeometry](https://arxiv.org/abs/2401.04403)** | Geometry-specific | Neural + algebraic, deductive database | Built-in | — |
+| **[ProofSpeed](https://github.com/nazeeh111/ProofSpeed)** | Lean 4 tooling | Profile proof costs, rewrite expensive proof bodies, replay with Lean, Lean4Lean, and Nanoda | Kernel-level replay | [![Stars](https://img.shields.io/github/stars/nazeeh111/ProofSpeed?style=social)](https://github.com/nazeeh111/ProofSpeed) |
 
 ---
 
